@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "repository": "https://github.com/Chrisstilez/tv-theme-overlook",
+  "themes": [
+    {
+      "id": "github:chrisstilez/tv-theme-overlook:overlook",
+      "title": "Overlook · moving",
+      "themeVersion": "1.1.0",
+      "path": "releases/1.1.0/cytv-theme.json",
+      "sha256": "1787bc03f94e932736ff97eabcee4473ae2a36951f855d6cd3f80c22692133d1"
+    },
+    {
+      "id": "github:chrisstilez/tv-theme-overlook:overlook",
+      "title": "Overlook · still",
+      "themeVersion": "1.0.0",
+      "path": "releases/1.0.0/cytv-theme.json",
+      "sha256": "93e5ed25102c3d71e9c38a5e0391d199e2fd89b54ace53cb06ebf617ca20d412"
+    }
+  ]
+}
