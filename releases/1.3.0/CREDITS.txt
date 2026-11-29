@@ -1,0 +1,50 @@
+Overlook — credits and rights
+=============================
+
+THEME (CSS, layout, descriptor)
+  Chrisstilez. Licensed CC BY-SA 4.0, matching the wallpaper licence.
+
+WALLPAPER STILL  assets/wallpaper.jpg
+  "Kilchurn Castle at sunrise"
+  Author:  MHoser (own work)
+  Source:  https://commons.wikimedia.org/wiki/File:Kilchurn_Castle_at_sunrise.jpg
+  Licence: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0
+  Changes: cropped to 16:9 and resampled to 3840x2160; re-encoded as JPEG.
+
+PREVIEW  assets/preview.jpg
+  Same source and licence as above. Cropped to 960x540.
+
+WALLPAPER VIDEO  assets/wallpaper-4k.mp4   (release 1.1.0 only)
+  A 53.5-second silent loop assembled from eight still photographs with
+  slow dissolves. 3840x2160, H.264, no audio.
+  In order of appearance:
+
+  1. "Above clouds before sun rise 2"
+     Licence: CC BY-SA 4.0
+     https://commons.wikimedia.org/wiki/File:Above_clouds_before_sun_rise_2.jpg
+  2. "Early Start, Lake Clearwater"
+     Licence: CC BY 2.0
+     https://commons.wikimedia.org/wiki/File:Early_Start_,_Lake_Clearwater_(28515974170).jpg
+  3. "Iceland Halsvik bay Selalda and Skrida mountains Krysuvikurberg cliffs"
+     Licence: CC BY-SA 3.0
+     https://commons.wikimedia.org/wiki/File:Iceland_H%C3%A4lsvik_bay_Selalda_and_Skrida_mountains_Krysuvikurberg_cliffs_IMG_0159.JPG
+  4. "Iceland road 427 Hraunsvik Skalabot Borgarfjall Langihryggur"
+     Licence: CC BY-SA 3.0
+     https://commons.wikimedia.org/wiki/File:Iceland_road_427_Hraunsvik_Skalabot_Borgarfjall_Langihryggur_IMG_0168.JPG
+  5. "Cub Lake at dawn in Rocky Mountain National Park"
+     Author:  NPS / Debra Miller. Public domain.
+     https://commons.wikimedia.org/wiki/File:Cub_Lake_at_dawn_in_Rocky_Mountain_National_Park._NPS-Debra_Miller_(18680833532).jpg
+  6. "Eureka Dunes, Death Valley National Park, California"
+     Licence: CC BY-SA 2.0
+     https://commons.wikimedia.org/wiki/File:Eureka_Dunes,_Death_Valley_National_Park,_California_(18173406366).jpg
+  7. "Kilchurn Castle at sunrise"
+     Author:  MHoser. Licence: CC BY-SA 4.0
+     https://commons.wikimedia.org/wiki/File:Kilchurn_Castle_at_sunrise.jpg
+  8. "Good Morning From the International Space Station"
+     Author:  NASA. Public domain.
+     https://commons.wikimedia.org/wiki/File:Good_Morning_From_the_International_Space_Station.jpg
+
+  Changes to all: cropped to 16:9, resampled to 3840x2160, combined into a
+  single silent H.264 sequence with crossfades.
+
+The share-alike terms of CC BY-SA apply to this package as a whole.
