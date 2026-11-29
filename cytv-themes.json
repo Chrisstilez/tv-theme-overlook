@@ -3,18 +3,32 @@
   "repository": "https://github.com/Chrisstilez/tv-theme-overlook",
   "themes": [
     {
-      "id": "github:chrisstilez/tv-theme-overlook:overlook",
-      "title": "Overlook · moving",
-      "themeVersion": "1.3.0",
-      "path": "releases/1.3.0/cytv-theme.json",
-      "sha256": "a90791fda7434eb3cd418b28bd4737c1c1771c4008d6756941f3a428ec2def77"
+      "id": "github:chrisstilez/tv-theme-overlook:overlook-mono",
+      "title": "Overlook · Mono (A)",
+      "themeVersion": "1.0.0",
+      "path": "releases/overlook-mono/1.0.0/cytv-theme.json",
+      "sha256": "479897334fdbd1a9aa4b68de401aa3d871f9259e736df6dec203dad435109c2e"
+    },
+    {
+      "id": "github:chrisstilez/tv-theme-overlook:overlook-shelf",
+      "title": "Overlook · Shelf (B)",
+      "themeVersion": "1.0.0",
+      "path": "releases/overlook-shelf/1.0.0/cytv-theme.json",
+      "sha256": "2618d965eee4c7cb1227757988fbec88842cebdbecd731f658a3ff01df12c490"
+    },
+    {
+      "id": "github:chrisstilez/tv-theme-overlook:overlook-bare",
+      "title": "Overlook · Bare (D)",
+      "themeVersion": "1.0.0",
+      "path": "releases/overlook-bare/1.0.0/cytv-theme.json",
+      "sha256": "94c61544e76d3293a7c23d79a5590bf4496b78f0e774d05cb93888e680b19a71"
     },
     {
       "id": "github:chrisstilez/tv-theme-overlook:overlook",
-      "title": "Overlook · still",
-      "themeVersion": "1.0.1",
-      "path": "releases/1.0.1/cytv-theme.json",
-      "sha256": "04870b1fa4b5205b85bc1c7086bb7ac05de120464e9f09c0a78253316e0ae74c"
+      "title": "Overlook · Classic",
+      "themeVersion": "1.3.0",
+      "path": "releases/1.3.0/cytv-theme.json",
+      "sha256": "a90791fda7434eb3cd418b28bd4737c1c1771c4008d6756941f3a428ec2def77"
     }
   ]
 }
