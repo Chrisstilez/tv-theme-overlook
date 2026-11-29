@@ -7,21 +7,21 @@
       "title": "Overlook · Mono (A)",
       "themeVersion": "1.0.0",
       "path": "releases/overlook-mono/1.0.0/cytv-theme.json",
-      "sha256": "479897334fdbd1a9aa4b68de401aa3d871f9259e736df6dec203dad435109c2e"
+      "sha256": "62cd0c87eb163cdf3b505d55ed7f464326e0687bfb3a70013d9cbf6fa020ec63"
     },
     {
       "id": "github:chrisstilez/tv-theme-overlook:overlook-shelf",
       "title": "Overlook · Shelf (B)",
       "themeVersion": "1.0.0",
       "path": "releases/overlook-shelf/1.0.0/cytv-theme.json",
-      "sha256": "2618d965eee4c7cb1227757988fbec88842cebdbecd731f658a3ff01df12c490"
+      "sha256": "de95c0a0865de0e73725096794ed0b687eac911a050954ab841eae1ded177765"
     },
     {
       "id": "github:chrisstilez/tv-theme-overlook:overlook-bare",
       "title": "Overlook · Bare (D)",
       "themeVersion": "1.0.0",
       "path": "releases/overlook-bare/1.0.0/cytv-theme.json",
-      "sha256": "94c61544e76d3293a7c23d79a5590bf4496b78f0e774d05cb93888e680b19a71"
+      "sha256": "93c7a4cd2646b16c9beb7321cc205853cfd49306308c28b82607097837085ed9"
     },
     {
       "id": "github:chrisstilez/tv-theme-overlook:overlook",
